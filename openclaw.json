@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.2",
+    "lastTouchedAt": "2026-03-05T07:17:31.536Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-05T04:58:45.065Z",
+    "lastRunVersion": "2026.3.2",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "anthropic:default": {
+        "provider": "anthropic",
+        "mode": "token"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anthropic/claude-sonnet-4-6"
+      },
+      "workspace": "/Users/naan/.openclaw/workspace",
+      "contextPruning": {
+        "mode": "cache-ttl",
+        "ttl": "1h"
+      },
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "heartbeat": {
+        "every": "1h"
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  },
+  "tools": {
+    "web": {
+      "search": {
+        "provider": "brave",
+        "apiKey": "<PLACEHOLDER_APIKEY>"
+      }
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": true
+        },
+        "command-logger": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "channels": {
+    "discord": {
+      "enabled": true,
+      "token": "<PLACEHOLDER_TOKEN>",
+      "allowBots": true,
+      "groupPolicy": "allowlist",
+      "streaming": "partial",
+      "guilds": {
+        "1295511362621145098": {
+          "requireMention": true,
+          "users": [
+            "1069497047046164540",
+            "1150820888963465326",
+            "1477214385721049248",
+            "1478947536545779783"
+          ],
+          "channels": {
+            "1478981413050253374": {
+              "requireMention": false
+            },
+            "1295511362621145101": {
+              "requireMention": false
+            },
+            "1295546334782165003": {
+              "requireMention": true
+            },
+            "1302233100553814026": {
+              "requireMention": true
+            },
+            "1348161628629241890": {
+              "requireMention": true
+            },
+            "1478605535116005529": {
+              "requireMention": true
+            },
+            "1478615942048256132": {
+              "requireMention": true
+            },
+            "1478626187600465922": {
+              "requireMention": true
+            },
+            "1478632663165308979": {
+              "requireMention": true
+            },
+            "1478952760664653954": {
+              "requireMention": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "<PLACEHOLDER_TOKEN>"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.snap",
+        "camera.clip",
+        "screen.record",
+        "contacts.add",
+        "calendar.add",
+        "reminders.add",
+        "sms.send"
+      ]
+    }
+  },
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    }
+  },
+  "plugins": {
+    "slots": {
+      "memory": "openclaw-mem0"
+    },
+    "entries": {
+      "discord": {
+        "enabled": true
+      },
+      "ravi": {
+        "enabled": true,
+        "config": {
+          "identityUuid": "58c8d1a8-3681-4047-aeca-16017ac9d194"
+        }
+      },
+      "openclaw-mem0": {
+        "enabled": true,
+        "config": {
+          "mode": "platform",
+          "apiKey": "<PLACEHOLDER_APIKEY>",
+          "userId": "agentnan",
+          "autoRecall": true,
+          "autoCapture": true,
+          "topK": 5
+        }
+      },
+      "memory-core": {
+        "enabled": false
+      },
+      "memory-lancedb": {
+        "enabled": false
+      }
+    },
+    "installs": {
+      "openclaw-mem0": {
+        "source": "npm",
+        "spec": "@mem0/openclaw-mem0",
+        "installPath": "/Users/naan/.openclaw/extensions/openclaw-mem0",
+        "version": "0.1.2",
+        "resolvedName": "@mem0/openclaw-mem0",
+        "resolvedVersion": "0.1.2",
+        "resolvedSpec": "@mem0/openclaw-mem0@0.1.2",
+        "integrity": "sha512-Q+lwwKUqltMoO0occDdxnUK1xnA76qhT9oNhqpNzYKHEfB7uY4KA484mDSNPZ7KwJudS88bantKOprjhpU+BcA==",
+        "shasum": "41601f54f1ccfa9874b1e47066e9db5f6d7923ea",
+        "resolvedAt": "2026-03-05T07:17:09.274Z",
+        "installedAt": "2026-03-05T07:17:25.323Z"
+      }
+    }
+  }
+}

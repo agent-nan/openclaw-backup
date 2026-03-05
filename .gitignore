@@ -1,0 +1,4 @@
+# Never commit real secrets
+*.bak
+memory/
+*.log
